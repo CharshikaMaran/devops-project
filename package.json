@@ -1,0 +1,11 @@
+{
+  "name": "devops-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A minimal Node.js app for a DevOps project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  }
+}
