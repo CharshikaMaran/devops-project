@@ -40,3 +40,9 @@ is for local development only and must not be used in production.
 
 Stop the services with `docker compose down`; add `-v` to also delete the
 database volume and its data.
+
+## CI
+
+GitHub Actions runs the tests and builds the Docker image for pull requests
+targeting `main` and pushes to `main`. It does not publish the image or require
+deployment credentials.
